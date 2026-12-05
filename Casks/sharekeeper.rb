@@ -17,6 +17,12 @@ cask "sharekeeper" do
 
   app "ShareKeeper.app"
 
+  postflight_steps do
+    run "/usr/bin/xattr",
+        args:         ["-dr", "com.apple.quarantine", "{{appdir}}/ShareKeeper.app"],
+        must_succeed: false
+  end
+
   uninstall quit: "org.codeberg.bell.sharekeeper"
 
   zap trash: [
@@ -26,8 +32,8 @@ cask "sharekeeper" do
   ]
 
   caveats <<~EOS
-    ShareKeeper is self-signed or ad-hoc signed and not notarized. If macOS
-    blocks it, remove the quarantine flag:
-      xattr -dr com.apple.quarantine "#{appdir}/ShareKeeper.app"
+    ShareKeeper is self-signed or ad-hoc signed and not notarized. Homebrew
+    removes the quarantine flag during installation. If macOS still blocks it,
+    allow it in System Settings > Privacy & Security > Open Anyway.
   EOS
 end
