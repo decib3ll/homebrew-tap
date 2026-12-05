@@ -1,0 +1,33 @@
+cask "sharekeeper" do
+  version "1.0.0"
+  sha256 "b6e709dcbcb7bc3c2b660d3756bf112ea0799633f7347daea9a483fa25671f28"
+
+  url "https://github.com/decib3ll/sharekeeper/releases/download/v#{version}/ShareKeeper-#{version}.zip"
+  name "ShareKeeper"
+  desc "Keeps network shares mounted automatically"
+  homepage "https://codeberg.org/bell/sharekeeper"
+
+  livecheck do
+    url :url
+    strategy :github_latest
+  end
+
+  depends_on arch: :arm64
+  depends_on macos: :golden_gate
+
+  app "ShareKeeper.app"
+
+  uninstall quit: "org.codeberg.bell.sharekeeper"
+
+  zap trash: [
+    "~/Library/Application Support/ShareKeeper",
+    "~/Library/Caches/org.codeberg.bell.sharekeeper",
+    "~/Library/Preferences/org.codeberg.bell.sharekeeper.plist",
+  ]
+
+  caveats <<~EOS
+    ShareKeeper is self-signed and not notarized. If macOS blocks it, remove
+    the quarantine flag:
+      xattr -dr com.apple.quarantine "#{appdir}/ShareKeeper.app"
+  EOS
+end
