@@ -1,6 +1,6 @@
 cask "sharekeeper" do
   version "1.0.0"
-  sha256 "b6e709dcbcb7bc3c2b660d3756bf112ea0799633f7347daea9a483fa25671f28"
+  sha256 "20f0667693bbdac367cd38178e855354d8a2cdafbb20668d4c01da523c8f0648"
 
   url "https://github.com/decib3ll/sharekeeper/releases/download/v#{version}/ShareKeeper-#{version}.zip"
   name "ShareKeeper"
