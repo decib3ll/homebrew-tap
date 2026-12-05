@@ -1,8 +1,8 @@
 cask "sharekeeper" do
   version "1.0.0"
-  sha256 "20f0667693bbdac367cd38178e855354d8a2cdafbb20668d4c01da523c8f0648"
+  sha256 "8fc1ed2d5ca1614bd5bf98aeefd9ba49db538796f30f6d361687d851d7319a31"
 
-  url "https://github.com/decib3ll/sharekeeper/releases/download/v#{version}/ShareKeeper-#{version}.zip"
+  url "https://github.com/decib3ll/sharekeeper/releases/download/v#{version}/ShareKeeper.zip"
   name "ShareKeeper"
   desc "Keeps network shares mounted automatically"
   homepage "https://codeberg.org/bell/sharekeeper"
