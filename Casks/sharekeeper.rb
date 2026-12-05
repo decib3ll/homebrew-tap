@@ -26,8 +26,8 @@ cask "sharekeeper" do
   ]
 
   caveats <<~EOS
-    ShareKeeper is self-signed and not notarized. If macOS blocks it, remove
-    the quarantine flag:
+    ShareKeeper is self-signed or ad-hoc signed and not notarized. If macOS
+    blocks it, remove the quarantine flag:
       xattr -dr com.apple.quarantine "#{appdir}/ShareKeeper.app"
   EOS
 end
