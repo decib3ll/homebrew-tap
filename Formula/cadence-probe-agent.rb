@@ -1,5 +1,5 @@
 class CadenceProbeAgent < Formula
-  desc "Cadence probe agent for private-network and edge monitoring"
+  desc "Probe agent for Cadence private-network and edge monitoring"
   homepage "https://status.quantumdev.org"
   version "0.1.0"
   license "AGPL-3.0-or-later"
@@ -36,7 +36,7 @@ class CadenceProbeAgent < Formula
     run [
       opt_bin/"cadence-probe-agent", "run",
       "--config", "#{Dir.home}/.config/cadence/probe-agent/config.toml",
-      "--env-file", "#{Dir.home}/.config/cadence/probe-agent/agent.env",
+      "--env-file", "#{Dir.home}/.config/cadence/probe-agent/agent.env"
     ]
     keep_alive true
     log_path var/"log/cadence-probe-agent.log"
