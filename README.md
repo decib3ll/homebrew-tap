@@ -1,6 +1,6 @@
 # Homebrew Tap
 
-Homebrew casks for [decib3ll](https://github.com/decib3ll) projects.
+Homebrew casks and formulas for [decib3ll](https://github.com/decib3ll) projects.
 
 ## ShareKeeper
 
@@ -12,3 +12,23 @@ ShareKeeper keeps SMB, FTP, NFS, WebDAV, and WebDAVS shares mounted on macOS.
 
 - [Codeberg](https://codeberg.org/bell/sharekeeper)
 - [GitHub mirror](https://github.com/decib3ll/sharekeeper)
+
+## cadence-probe-agent
+
+```sh
+brew install decib3ll/tap/cadence-probe-agent
+brew services start cadence-probe-agent
+```
+
+The Cadence probe agent runs private-network and edge checks for
+[Cadence](https://status.quantumdev.org). Configure it with
+`~/.config/cadence/probe-agent/config.toml` and
+`~/.config/cadence/probe-agent/agent.env`; qops manages both on managed hosts.
+
+Release archives are published as GitHub releases on this tap while the Cadence
+Forgejo release workflow is being set up. The formula pins each archive URL and
+SHA-256; replace the URLs with the Forgejo release base when that becomes the
+canonical source.
+
+- [cadence-probe-agent releases](https://github.com/decib3ll/homebrew-tap/releases)
+
