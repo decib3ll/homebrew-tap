@@ -4,6 +4,11 @@ class CadenceProbeAgent < Formula
   version "0.1.0"
   license "AGPL-3.0-or-later"
 
+  bottle do
+    root_url "https://github.com/decib3ll/homebrew-tap/releases/download/cadence-probe-agent-v0.1.0"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "0d4747ec2d1b88175c755244d3553b456119ad808892e7bea37289f473ff51d7"
+  end
+
   on_macos do
     on_arm do
       url "https://github.com/decib3ll/homebrew-tap/releases/download/cadence-probe-agent-v0.1.0/cadence-probe-agent_0.1.0_darwin_arm64.tar.gz"
