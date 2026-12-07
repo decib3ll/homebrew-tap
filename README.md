@@ -28,7 +28,8 @@ The Cadence probe agent runs private-network and edge checks for
 Release archives are published as GitHub releases on this tap while the Cadence
 Forgejo release workflow is being set up. The formula pins each archive URL and
 SHA-256; replace the URLs with the Forgejo release base when that becomes the
-canonical source.
+canonical source. The `arm64_sequoia` bottle is required for onyx because its
+Xcode/CLT toolchain is too old for Homebrew 7 source builds.
 
 - [cadence-probe-agent releases](https://github.com/decib3ll/homebrew-tap/releases)
 
