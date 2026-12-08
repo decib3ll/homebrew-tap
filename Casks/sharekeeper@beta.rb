@@ -2,8 +2,8 @@ cask "sharekeeper@beta" do
   # Updated by .github/workflows/beta.yml in decib3ll/sharekeeper. The workflow
   # replaces `version` and `sha256`; keep the URL template below in sync with
   # the artifact naming there.
-  version "0.0.0-beta.0"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  version "1.0.0-beta.12"
+  sha256 "7d898207cf525533a64965e9b33cec57aeb4d376722a2d57a40671f899f4dc4d"
 
   url "https://artifacts.quantumdev.org/repos/raw/forgejo-public/sharekeeper/beta/ShareKeeper-#{version}.zip"
   name "ShareKeeper Beta"
