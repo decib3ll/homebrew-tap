@@ -13,6 +13,17 @@ ShareKeeper keeps SMB, FTP, NFS, WebDAV, and WebDAVS shares mounted on macOS.
 - [Codeberg](https://codeberg.org/bell/sharekeeper)
 - [GitHub mirror](https://github.com/decib3ll/sharekeeper)
 
+### Beta
+
+```sh
+brew install --cask decib3ll/tap/sharekeeper@beta
+```
+
+Beta builds come from the latest `main` commit and are published to
+`https://artifacts.quantumdev.org/repos/raw/forgejo-public/sharekeeper/beta/`.
+The beta cask installs the same app as the stable cask; uninstall one before
+installing the other.
+
 ## cadence-probe-agent
 
 ```sh
